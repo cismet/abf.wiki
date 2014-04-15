@@ -1,3 +1,6 @@
+### New in version 3.6.1
+[[issue #36] (https://github.com/cismet/abf/issues/36)] Error in de L10N
+
 ### New in version 3.6
 [[issue #31] (https://github.com/cismet/abf/issues/31)] Generate security jar fails silently  
 [[issue #35] (https://github.com/cismet/abf/issues/35)] Generate security jar should remove old entry  
