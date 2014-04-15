@@ -1,3 +1,10 @@
+### New in version 3.6
+[[issue #31] (https://github.com/cismet/abf/issues/31)] Generate security jar fails silently
+[[issue #35] (https://github.com/cismet/abf/issues/35)] Generate security jar should remove old entry
+[[issue #32] (https://github.com/cismet/abf/issues/32)] Security jar diff
+[[issue #33] (https://github.com/cismet/abf/issues/33)] user.home var for keystores
+[[issue #34] (https://github.com/cismet/abf/issues/34)] optional refresh of domainserver users
+
 ### New in version 3.5
 [[issue #30] (https://github.com/cismet/abf/issues/30)] Integrate clerkster service for security jar
 
