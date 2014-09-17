@@ -1,3 +1,7 @@
+### New in version 3.6.2
+[[issue #37] (https://github.com/cismet/abf/issues/37)] Automatic user refresh takes too many resouces
+[[issue #38] (https://github.com/cismet/abf/issues/38)] Wrong usergroup removal in change group membership wizard
+
 ### New in version 3.6.1
 [[issue #36] (https://github.com/cismet/abf/issues/36)] Error in de L10N
 
