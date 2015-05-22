@@ -1,3 +1,6 @@
+### New in version 3.7
+[[issue #41] (https://github.com/cismet/abf/issues/41)] Possibility to group configuration attributes
+
 ### New in version 3.6.3
 [[issue #40] (https://github.com/cismet/abf/issues/40)] Make data-objects bugfixes available
 
