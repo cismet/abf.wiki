@@ -1,3 +1,6 @@
+### New in version 3.7.1
+[[issue #42] (https://github.com/cismet/abf/issues/42)] NPE during usage of clerkster sign service (library support)
+
 ### New in version 3.7
 [[issue #41] (https://github.com/cismet/abf/issues/41)] Possibility to group configuration attributes
 
