@@ -1,3 +1,7 @@
+### New in version 3.7.2
+[[issue #43] (https://github.com/cismet/abf/issues/43)] Definition of a default value leads to an exception    
+[[issue #44] (https://github.com/cismet/abf/issues/44)] Default values cannot be removed if defined once
+
 ### New in version 3.7.1
 [[issue #42] (https://github.com/cismet/abf/issues/42)] NPE during usage of clerkster sign service (library support)
 
