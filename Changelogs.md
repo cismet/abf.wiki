@@ -1,3 +1,6 @@
+### New in version 3.7.3
+[[issue #45] (https://github.com/cismet/abf/issues/45)] Sync does not diff correctly
+
 ### New in version 3.7.2
 [[issue #43] (https://github.com/cismet/abf/issues/43)] Definition of a default value leads to an exception    
 [[issue #44] (https://github.com/cismet/abf/issues/44)] Default values cannot be removed if defined once
