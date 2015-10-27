@@ -1,3 +1,8 @@
+### New in version 4.0
+[[issue #57] (https://github.com/cismet/abf/issues/57)] Cache out of sync on delete  
+[[issue #50] (https://github.com/cismet/abf/issues/50)] Upgrade to NB8  
+[[issue #55] (https://github.com/cismet/abf/issues/55)] Disable synchronisation context menu item  
+
 ### New in version 3.7.3
 [[issue #45] (https://github.com/cismet/abf/issues/45)] Sync does not diff correctly
 
